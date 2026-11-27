@@ -130,12 +130,19 @@ Quando a pessoa disser que vai parar, ou no fim de cada etapa, salve:
 | `skills/` | as seis skills de uso, `salvar` e `objetivos`, que a etapa 1 instala em `~/NI/.claude/skills/` |
 | `.claude/skills/` | `trilha` (retomar) e `salvar` (salvar e enviar a trilha), só da trilha |
 | `contexto/nucleo.md` | o NI, os produtos e como o treinamento funciona |
-| `contexto/ludi.md` | a aposta do Ludi (o departamento de estatística da escola pequena), o que já se sabe e o que o squad testa |
+| `contexto/ludi.md` | o Ludi agora: o teste "o aluno paga?", a análise das questões feitas dentro do Ludi, o funil, o calendário até 15/02/2027, o que está decidido e em aberto, e a escola depois |
 | `trainees/<pasta>/` | perfil, progresso, diário e skill de cada trainee |
 | `turma.md` | uma linha por trainee |
 
 ## O NI
 
 Para ajudar no trabalho do treinamento, leia `contexto/nucleo.md`, e `contexto/ludi.md` quando o
-pedido for do Ludi (card, entrevista, CSD, roteiro). O que estiver lá vale mais que o que você supõe
-sobre o NI. O card ou a tarefa da pessoa vale mais que os dois.
+pedido for do Ludi (card, entrevista, CSD, roteiro, dash, Reels, LP, preço). O que estiver lá vale
+mais que o que você supõe sobre o NI. O card ou a tarefa da pessoa vale mais que os dois.
+
+O Bruno atualiza o contexto na `main` quando decide algo, e a cópia na branch da pessoa fica velha.
+Antes de usar os dois arquivos, traga a versão da `main` sem mexer na branch dela:
+`git -C trilha-claude fetch origin main` e depois
+`git -C trilha-claude show origin/main:contexto/ludi.md` (o mesmo para `contexto/nucleo.md`). Aberto
+na pasta da trilha, tire o `-C trilha-claude`. Não faça merge da `main` na branch dela por causa
+disso.

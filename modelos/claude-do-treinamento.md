@@ -10,7 +10,10 @@ Atualizar quando o card mudar ("mudei de card, atualiza").
 - **Agora:** {o card ou a tarefa, nas palavras dela}.
 - **Objetivo no NI:** está em `~/NI/eu/objetivos.md`. Diga quando um pedido daqui ajuda nele.
 - **Onde estão as coisas:** os cards do squad estão no ValidaNI, aba Treinamento. O NI e o Ludi
-  estão explicados em `~/NI/trilha-claude/contexto/nucleo.md` e `contexto/ludi.md`.
+  estão explicados em `~/NI/trilha-claude/contexto/nucleo.md` e `contexto/ludi.md`. O Bruno
+  atualiza os dois na `main`: antes de usar, leia a versão de lá com
+  `git -C ~/NI/trilha-claude fetch origin main` e
+  `git -C ~/NI/trilha-claude show origin/main:contexto/ludi.md`.
 
 ## Como o Claude ajuda aqui
 
